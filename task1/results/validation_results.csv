@@ -1,0 +1,6 @@
+Test ID,Test type,Input condition,Expected result,Observed result,Status,Evidence
+V1,Normal valid case,"RST=0, Enable=1, A=1, B=1","Y=1","Pending capture from user's simulator","Not yet evidenced","Add screenshot of actual simulation output"
+V2,Reset priority case,"RST=1, Enable=1, A=1, B=1","Y=0","Pending capture from user's simulator","Not yet evidenced","Add screenshot of actual simulation output"
+V3,Enable disabled case,"RST=0, Enable=0, A=1, B=1","Y=0","Pending capture from user's simulator","Not yet evidenced","Add screenshot of actual simulation output"
+V4,Missing input boundary check,"A is missing in source data","Reject/flag as invalid before applying to 1-bit RTL","Not applicable to ordinary 1-bit RTL input","Needs external input validation","Document CSV/pre-processing check; do not claim RTL detects missing"
+V5,Out-of-range boundary check,"A=2 in source data","Reject/flag as invalid before applying to 1-bit RTL","Not applicable to ordinary 1-bit RTL input","Needs external input validation","Document CSV/pre-processing check; do not claim RTL detects value 2"
